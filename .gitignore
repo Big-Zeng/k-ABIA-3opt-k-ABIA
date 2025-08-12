@@ -1,0 +1,11 @@
+##ignore this file##
+/target/
+/src/test/
+.idea
+.project
+.settings
+/data
+/output
+/output2
+/output3
+/output3 - 副本
